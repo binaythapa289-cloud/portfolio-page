@@ -4,25 +4,107 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Binay Thapa | BTech CST Student</title>
+  <title>Binay Thapa | B.Tech CST Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="card">
-    <h1>Binay Thapa</h1>
-    <p class="subtitle">5th Sem BTech CST Student</p>
-    <p class="bio">
-      Learning programming, building projects, and documenting my coding journey on GitHub.
-    </p>
-    <div class="skills">
-      <span>C</span>
-      <span>Python</span>
-      <span>HTML & CSS</span>
-      <span>Git & GitHub</span>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Binay<span>.</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <a href="https://github.com" target="_blank" class="btn">View My GitHub</a>
-  </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <p class="badge">5th Sem B.Tech CST Student • SMIT</p>
+      <h1>Hi, I'm <span>Binay Thapa</span></h1>
+      <p class="bio">
+        Computer Science & Technology undergraduate exploring Back-End Development,
+        Cybersecurity, and Computer Networks. I enjoy turning coursework concepts into
+        working code and documenting my progress on GitHub.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://github.com/binaythapa289-cloud" target="_blank" class="btn primary">View My GitHub</a>
+        <a href="#projects" class="btn secondary">See Projects</a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <p>Python, Java (OOP), C, SQL</p>
+        </div>
+        <div class="skill-card">
+          <h3>Web & Back-End</h3>
+          <p>HTML5, CSS3, Responsive Design, Python Back-End</p>
+        </div>
+        <div class="skill-card">
+          <h3>Core CS & Security</h3>
+          <p>Data Structures & Algorithms, OS, DBMS, Computer Networks, Cybersecurity</p>
+        </div>
+        <div class="skill-card">
+          <h3>Tools & Workflow</h3>
+          <p>Git, GitHub, VS Code, Linux</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="tag">Web Development</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive developer portfolio built with semantic HTML5 and modern CSS Grid/Flexbox, hosted on GitHub
+            Pages.</p>
+          <a href="https://github.com/binaythapa289-cloud/portfolio-page" target="_blank" class="project-link">Source
+            Code →</a>
+        </article>
+
+        <article class="project-card">
+          <span class="tag">Machine Learning / PBL</span>
+          <h3>Wind Turbine RUL Prediction</h3>
+          <p>Project-Based Learning study analyzing Remaining Useful Life prediction of wind turbines using Recurrent
+            Neural Networks.</p>
+          <a href="https://github.com/binaythapa289-cloud" target="_blank" class="project-link">Explore Repo →</a>
+        </article>
+
+        <article class="project-card">
+          <span class="tag">Core CS</span>
+          <h3>Algorithms & Java OOP Lab</h3>
+          <p>Implementations of classic data structures, sorting/graph algorithms, and object-oriented Java systems from
+            coursework.</p>
+          <a href="https://github.com/binaythapa289-cloud" target="_blank" class="project-link">Explore Repo →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-box">
+      <h2>Get In Touch</h2>
+      <p>Open to internships in Cybersecurity, Back-End Development, or collaborative coding projects.</p>
+      <div class="hero-buttons">
+        <a href="https://github.com/binaythapa289-cloud" target="_blank" class="btn primary">GitHub Profile</a>
+        <a href="mailto:your-binaythapa289@gmail.com" class="btn secondary">Send an Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Binay Thapa • Built with HTML & CSS</p>
+  </footer>
 </body>
 
 </html>
